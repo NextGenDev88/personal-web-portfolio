@@ -26,15 +26,15 @@ export const projectsData = [
         role: 'Full Stack Developer',
         demo: '',
     },
-    {
-        id: 4,
-        name: '',
-        description: "",
-        tools: [],
-        code: '',
-        demo: '',
-        role: '',
-    }
+    // {
+    //     id: 4,
+    //     name: '',
+    //     description: "",
+    //     tools: [],
+    //     code: '',
+    //     demo: '',
+    //     role: '',
+    // }
 ];
 
 

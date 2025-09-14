@@ -1,6 +1,6 @@
 {
   "name": "developer-portfolio",
-  "description": "Portfolio of Yuril Zhylkin",
+  "description": "Portfolio of Yurii Zhylkin",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -30,6 +30,6 @@
     "eslint-config-next": "15.1.1",
     "postcss": "latest",
     "sass": "^1.69.5",
-    "tailwindcss": "^4.1.13"
+    "tailwindcss": "^3.4.0"
   }
 }

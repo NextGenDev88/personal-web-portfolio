@@ -32,7 +32,6 @@ export default async function Home() {
       <Skills />
       <Projects />
       <Education />
-      <Blog blogs={blogs} />
     </div>
   )
 };
